@@ -8,7 +8,7 @@ const { mergeOptions } = require('../lib/v50-identity')
 
 const opts = mergeOptions({
   canDevice: process.env.CAN_DEVICE || 'can0',
-  preferredAddress: Number(process.env.V50_ADDR || process.env.V60_ADDR || 25),
+  preferredAddress: Number(process.env.V50_ADDR || process.env.V60_ADDR || 28),
   ownMmsi: process.env.V50_MMSI || process.env.V60_MMSI || '244999001',
   modelId: process.env.VHF_MODEL || 'V60B',
   modelVersion: process.env.VHF_MODEL || 'V60B',

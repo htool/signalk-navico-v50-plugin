@@ -23,12 +23,12 @@ module.exports = function (app) {
         preferredAddress: {
           type: 'number',
           title: 'Preferred N2K address',
-          default: 25,
+          default: 28,
         },
         uniqueNumber: {
           type: 'number',
           title: 'ISO unique number (15-bit serial)',
-          default: 12345,
+          default: 28471,
         },
         productCode: {
           type: 'number',
